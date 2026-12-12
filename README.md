@@ -1,6 +1,6 @@
 # 码翼 CodWing 社区
 
-这里接收 Codex、Claude 桌面版和 Antigravity 的皮肤与扩展投稿。只需一个 GitHub 账号和一个公开作品仓库。
+这里接收 Codex、Claude 桌面版和 Antigravity 的皮肤与扩展投稿。皮肤可直接上传一个文件。
 
 [投稿皮肤](https://github.com/255-cyt/CodWing-Community/issues/new?template=theme.yml) · [投稿扩展](https://github.com/255-cyt/CodWing-Community/issues/new?template=extension.yml) · [查看审核进度](https://github.com/255-cyt/CodWing-Community/issues)
 
@@ -8,21 +8,18 @@
 
 作品及素材的权利归原作者和其他权利人所有。CodWing 维护收录目录和投稿审核。第三方作品按原始许可使用，收录不授予额外转载或商用权利。请保留作者、原作链接和许可声明。
 
-[查看逐项来源、许可与下架方式](ATTRIBUTION.md) · [主题收录目录](market/collection.json) · [审核通过的投稿](market/themes.json)
+[查看逐项来源、许可与下架方式](ATTRIBUTION.md) · [主题收录目录](market/collection.json) · [仓库投稿](market/themes.json) · [文件投稿](market/submissions.json)
 
 客户端统一在「CodWing 社区」展示随附配色、适配主题、外部作品引用和通过审核的投稿。外部作品仍从原站读取，第三方主题包和图片不在这里重新发布。
 
 ## 分享皮肤
 
-1. 在皮肤编辑器中导出主题配置。在自己的公开 GitHub 仓库根目录上传下表对应的 JSON 文件，每个客户端各一份，文件最大 3 MiB。
-2. 打开文件所在的提交，复制完整的 40 位提交编号。填写皮肤投稿表单，附上预览图、授权说明和来源。请先检查主题内嵌的照片和文字，截图请隐藏私人内容。
-3. 维护者核对配置、预览效果和授权后，将审核过的版本登记到[皮肤目录](market/themes.json)。后续更新请重新提交新版本。用户安装时会核对文件摘要。
+1. 在对应客户端的「皮肤管理 → 我的主题」保存作品，点作品旁的「投稿」。也可从「CodWing 社区 → 投稿主题」选择已保存作品。
+2. 检查主题文字、背景和照片，选择使用许可。如使用他人素材，请在来源栏说明作者、出处和授权。勾选确认后点「生成并前往投稿」。
+3. 登录自己的 GitHub 账号。把新打开的文件夹里的 `codwing-…json` 拖到投稿框，等上传完成再点击提交。无需建仓库。投稿将公开显示，请勿上传私人内容。
+4. 也可选择「复制 AI 投稿指令」，粘贴给能访问这份文件和浏览器的本机 AI。请自己登录并在提交前确认公开内容，不要把账号密码或令牌发给 AI。
 
-| 客户端 | 文件名 | 内容 |
-| --- | --- | --- |
-| Codex | `theme.json` | Codex 导出的配色与外观配置，不包含本机壁纸文件 |
-| Claude 桌面版 | `claude-theme.json` | 导出的 Claude 主题，host 为 claude |
-| Antigravity | `antigravity-theme.json` | 导出的 Antigravity 主题，host 为 antigravity |
+投稿人保留作品权利，并授权 CodWing 按所选许可展示和分发作品。选择 `Personal use` 表示允许个人下载和使用，其他使用方式请先联系作者。不得冒用他人署名或未经授权搬运。维护者核对后才会将对应版本加入[投稿目录](market/submissions.json)，更新时请重新投稿。旧版可在同一表单附公开作品链接和许可。
 
 ## 分享扩展
 

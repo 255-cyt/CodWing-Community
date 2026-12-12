@@ -1,53 +1,21 @@
 name: 皮肤投稿
-description: 提交皮肤或更新已收录的版本
+description: 上传 CodWing 为已保存主题生成的一个 JSON 文件
 title: "[皮肤] "
 labels: ["theme"]
 body:
   - type: markdown
     attributes:
       value: |
-        请先阅读[投稿说明](https://github.com/255-cyt/CodWing-Community#readme)。所有内容公开可见。提交后由维护者审核，不会自动上架。
-  - type: dropdown
-    id: host
-    attributes:
-      label: 客户端
-      options:
-        - Codex
-        - Claude
-        - Antigravity
-    validations:
-      required: true
-  - type: input
-    id: repo
-    attributes:
-      label: 公开 GitHub 仓库
-      placeholder: author/repository
-    validations:
-      required: true
-  - type: input
-    id: revision
-    attributes:
-      label: 完整的 40 位提交 SHA
-    validations:
-      required: true
-  - type: input
-    id: license
-    attributes:
-      label: 许可证
-      placeholder: MIT
-    validations:
-      required: true
+        在「皮肤管理 → 我的主题」点击作品旁的「投稿」，检查图片、文字和授权后生成投稿文件。无需新建仓库。
+        **这里公开可见。** 请只上传自己的作品或已获授权的内容。提交即表示同意 CodWing 按所选许可展示和分发，作品权利归原权利人。请勿上传私人照片、令牌或本机路径。
   - type: textarea
-    id: details
+    id: attachment
     attributes:
-      label: 主题名称、预览图与素材来源
-      description: 如为更新，请附上变更说明。请勿粘贴令牌或个人数据。
+      label: 拖入投稿文件
+      description: 把 codwing- 开头的 JSON 拖到下方，等上传完成再点提交。可补充预览或来源。使用旧版时也可提供公开作品链接与许可。
+      placeholder: 从打开的文件夹拖入一个 JSON 文件
     validations:
       required: true
-  - type: checkboxes
-    id: consent
+  - type: markdown
     attributes:
-      label: 发布授权
-      options:
-        - label: 我有权分享本作品和所含素材，同意按所列许可证在 CodWing 社区分发。
-          required: true
+      value: 维护者核对来源、授权和内容后决定是否收录。修改、撤回或申请下架请在原投稿中说明。
