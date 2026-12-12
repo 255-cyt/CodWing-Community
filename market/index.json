@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "updated_at": "2026-11-02T11:20:36Z",
+  "scripts": [
+    {
+      "id": "codex-relay-balance",
+      "name": "Codex Relay Balance",
+      "description": "通用中转站余额与模型用量监控，支持自动读取或手动填写接口、日期范围、Token 明细和实际扣费倍率。",
+      "version": "0.3.7",
+      "author": "Codex++ Community",
+      "tags": [
+        "codex",
+        "relay",
+        "balance",
+        "sub2api",
+        "ui"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-relay-balance.js",
+      "sha256": "DA8103FE920EE487A0ADB82BDC5CD74169B536EF12330F0A651F2A93B6B85237",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "中转站需提供余额和模型用量查询接口"
+      ],
+      "limitations": [
+        "默认兼容 sub2api 的 /v1/usage 接口",
+        "接口需返回 balance 或 remaining，以及 model_stats 字段",
+        "实际扣费倍率按 actual_cost ÷ cost 计算，属于查询范围内的加权结果"
+      ]
+    },
+    {
+      "id": "codex-native-matrix-selector",
+      "name": "Codex Model Matrix",
+      "description": "紧凑且适配主题的 Codex 模型选择器，配备可拖动吸附的推理强度滑块。 A compact theme-aware Codex model selector with a snap-drag reasoning slider.",
+      "version": "1.0.0",
+      "author": "lx",
+      "tags": [
+        "codex",
+        "models",
+        "reasoning",
+        "ui"
+      ],
+      "homepage": "https://github.com/Xiazhixuan119748/Codex-Model-Matrix",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/Codex%20Model%20Matrix.js",
+      "sha256": "01e05efec088df6c3eb7e6c1538fe2a685d402515130a854fb457532529b9d9d"
+    },
+    {
+      "id": "codex-context-used-meter",
+      "name": "Codex Context Used Meter",
+      "description": "在 Codex App 对话界面显示当前会话上下文余量，并支持可选 Provider 余额、消耗动画、悬停历史图、inline/floating 显示和主题切换。",
+      "version": "101",
+      "author": "Minghou-Lei",
+      "tags": [
+        "context",
+        "tokens",
+        "ui",
+        "meter"
+      ],
+      "homepage": "https://github.com/Minghou-Lei/codex-context-used-meter",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-context-used-meter.js",
+      "sha256": "d2a5efe42d88d9b706b8ca8799947d2bc31c1b608b30c2673ac36fa0050911ab"
+    },
+    {
+      "id": "hide-usage-alert",
+      "name": "Hide Usage Alert",
+      "description": "隐藏额度提醒与顶栏获取 Plus 按钮",
+      "version": "0.1.5",
+      "author": "0xTotoroX",
+      "tags": [
+        "usage",
+        "quota",
+        "ui",
+        "hide"
+      ],
+      "homepage": "https://github.com/0xTotoroX/codex-hide-usage-alert",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/hide-usage-alert.js",
+      "sha256": "c7e907e998bfc3d4153302fa84dfb0b1e4fa16d6e738db669713a84872f631d6"
+    },
+    {
+      "id": "model-deck",
+      "name": "Model Deck",
+      "description": "悬停官方模型按钮打开模型矩阵，自动识别模型能力，支持用户置顶、名称列调宽、Fast 切换和全局预设",
+      "version": "0.3.9",
+      "author": "0xTotoroX",
+      "tags": [
+        "codex",
+        "models",
+        "reasoning",
+        "fast",
+        "presets",
+        "ui"
+      ],
+      "homepage": "https://github.com/0xTotoroX/model-deck",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/model-deck.js",
+      "sha256": "381362c2bffbc570a27a1879fd18b59235dd0bf7a7d42817bacf666c466a3fa5"
+    },
+    {
+      "id": "codex-token-usage",
+      "name": "Codex Token Usage",
+      "description": "显示token消耗统计",
+      "version": "0.1.7",
+      "author": "Albert_Luo",
+      "tags": [
+        "codex",
+        "tokens",
+        "usage",
+        "metrics",
+        "cache"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-token-usage.js",
+      "sha256": "03808d22f53da374837227636ebd9f1ba593fe5aba6219e90e636d7ed7c806eb"
+    },
+    {
+      "id": "codex-daily-token-usage",
+      "name": "Codex Daily Token Usage",
+      "description": "每日 Token 统计，近 5 日滚动存储，支持新版 RPC 历史回填与长任务跨日增量，提供深色模式、Model 价格、成本估算、趋势明细和分享图",
+      "version": "1.4.19",
+      "author": "kts-kris",
+      "tags": [
+        "codex",
+        "tokens",
+        "usage",
+        "daily",
+        "share",
+        "ui"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-daily-token-usage.js",
+      "sha256": "7be784882ab80103acf9c6dd788e76feb02e776aea82145f80e2ed745212dec5"
+    },
+    {
+      "id": "codex-list-pagebuster",
+      "name": "Codex List Pagebuster",
+      "description": "补强会话列表",
+      "version": "0.1.1",
+      "author": "puppnn",
+      "tags": [
+        "codex",
+        "history",
+        "sidebar",
+        "sessions",
+        "ui"
+      ],
+      "homepage": "",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-list-pagebuster.js",
+      "sha256": "756ee2e2a91df449738192ae500de1ab75cbbc7129968982ca37f6f5a9aad78e"
+    },
+    {
+      "id": "tux-toolbar-buddy",
+      "name": "Tux Toolbar Buddy",
+      "description": "把菜单入口轻量化为Tux工具栏按钮，隐藏状态点和版本信息。",
+      "version": "0.1.1",
+      "author": "0xTotoroX",
+      "tags": [
+        "menu",
+        "toolbar",
+        "icon",
+        "ui"
+      ],
+      "homepage": "https://github.com/0xTotoroX/tux-toolbar-buddy",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/tux-toolbar-buddy.js",
+      "sha256": "6570fba293c751958b6cf7077b51458e1b126cf99c9168c321729316a7f0262b"
+    },
+    {
+      "id": "bennett-ui-improvements",
+      "name": "Bennett UI Improvements",
+      "description": "彩色项目管理界面、额度显示与提示隐藏、Markdown 预览增强，以及仅提高 Codex 原生历史查询上限的轻量功能；由 b-nnett/codex-plusplus-bennett-ui 迁移适配至 BigPizzaV3 Codex++。",
+      "version": "1.2.4",
+      "author": "bennett; JHees",
+      "tags": [
+        "codex",
+        "ui",
+        "sidebar",
+        "settings",
+        "polish",
+        "markdown",
+        "math",
+        "history"
+      ],
+      "homepage": "https://github.com/JHees/bennett-ui-improvements-for-codexplusplus",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/bennett-ui-improvements.js",
+      "sha256": "39145ddb1101d41524f56cb96cfce7d1bc0e26baa8c11bedb32e7a144d2a9a29"
+    },
+    {
+      "id": "codex-provider-guard",
+      "name": "Codex Provider Guard",
+      "description": "只读检查供应商 ID、会话分桶和本地端口风险；修复必须在 Codex++ 原生管理器中确认执行。",
+      "version": "1.0.2",
+      "author": "k9ight000",
+      "tags": [
+        "codex",
+        "provider",
+        "sessions",
+        "safety",
+        "cpa"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlus",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-provider-guard.js",
+      "sha256": "a047592791a2836fd1d665c7b0a8ca8f64a8924ee4b2a08f09e3c52b12dec5b1"
+    },
+    {
+      "id": "codex-live-token-cost",
+      "name": "Codex Live Token Cost",
+      "description": "实时查看输入框上方的 Token 消耗，本地解锁官方个人资料页，并追踪历史用量与使用趋势。",
+      "version": "0.7.9",
+      "author": "Tianzora",
+      "tags": [
+        "codex",
+        "tokens",
+        "cost",
+        "usage"
+      ],
+      "homepage": "https://github.com/Tianzora/codex-token-cost",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-live-token-cost.js",
+      "sha256": "8F340EFE8233D62262804F6EA4A128208C81B883E1D8C6491DB2964D3D98D1BE"
+    },
+    {
+      "id": "prompt-optimize",
+      "name": "Prompt Optimize",
+      "description": "在输入框旁调用外部 LLM 一键优化提示词，支持 OpenAI/Anthropic 兼容 API 与一键还原。",
+      "version": "1.0.5",
+      "author": "Codex++ Community",
+      "tags": [
+        "prompt",
+        "ui",
+        "productivity",
+        "optimize",
+        "llm",
+        "openai",
+        "anthropic"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/prompt-optimize.js",
+      "sha256": "a530b7cbd9002643041d20202fd60dc0d2ddc33217129de67e5c55effe97eb0f"
+    },
+    {
+      "id": "codex-plugin-translator",
+      "name": "Codex 插件翻译器",
+      "description": "为 Codex 插件页面提供中英双语翻译，支持 Google 免费翻译与可选 DeepSeek 重译。",
+      "version": "1.0.0-rc2",
+      "author": "cocoxia123",
+      "tags": [
+        "codex",
+        "translation",
+        "chinese",
+        "plugins",
+        "ui"
+      ],
+      "homepage": "https://github.com/cocoxia123/CodexPluginTranslator",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-plugin-translator.js",
+      "sha256": "7baf09e43e1e0d7a2db7790b9a9bee9c186a3796869baa73eee04aaa9fbfb4b4"
+    },
+    {
+      "id": "deepseek-token-usage",
+      "name": "DeepSeek Token Usage",
+      "description": "按 DeepSeek 官方费率逐条请求统计 token 用量与费用；按天/按月图表、峰谷时段计价、缓存命中拆分；面板可拖动缩放、可收成 mini 条；可选显示账户余额与每日余额消耗（顶栏还有一个小药丸入口，显示今日花费；面板没在看时不画图表、助手自动降频）（按天逐笔累加、跨零点按小时分摊；助手会回读本机 balance.log 把缺口补成真实数据），余额只认查到的数字，全部由可选的本机助手提供（面板不收集 Key，也没有手动填余额的入口）。只观察不改写，响应正文按 provider/model 归属读取：DeepSeek 域名的请求，或 OpenAI 兼容 completions 路径且本次请求点名了 deepseek 模型的请求。",
+      "version": "1.19.17",
+      "author": "Saydness",
+      "tags": [
+        "codex",
+        "deepseek",
+        "tokens",
+        "cost",
+        "usage",
+        "chart",
+        "ui"
+      ],
+      "homepage": "https://github.com/Saydness/codexpp-deepseek-token-usage",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/deepseek-token-usage.js",
+      "sha256": "a2a375d0ab4fb9f01ef467b0a069334f0f9d46e6cfdcf2ded6e9e02f5655882c",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "Codex 会话中使用 DeepSeek 模型",
+        "（可选）账户余额：完全交给本机助手（面板上没有手填入口，也不收集 Key）——装一次助手，它在本机用 Codex 已有的那把 Key 每 5 分钟自动更新一次，点「刷新余额」立刻补一次",
+        "（可选）余额自动更新：面板「设置 → 本机助手」里点「一键安装（交给 Codex）」，安装请求会直接写进 Codex 对话框、由它在这台电脑上执行，不用复制粘贴；也可以点「复制安装命令」自己粘。支持 Codex++ 现有的三种安装包（Windows x64、macOS Intel、macOS Apple 芯片），命令按当前系统给、也能手动切换。Windows 上还会顺带注册一个计划任务（登录时 + 每 5 分钟巡检），看门狗万一被应用重启或杀软带走会自动拉回来；安装动作本身也会切到“真实环境”里执行，不受 Codex 沙箱的文件覆盖层影响。缺 Node.js 时脚本先检测、再自动补上（Windows 优先 winget、macOS 优先 Homebrew，都不需要管理员权限）"
+      ],
+      "limitations": [
+        "只在 Codex 页面内运行时采集，其他客户端的 DeepSeek 调用不计入",
+        "费用按内置官方费率表估算，与账号实际账单可能有小额差异",
+        "历史数据保存在本机 localStorage，清理站点数据后会丢失",
+        "账户余额只认查到的数字（接口返回 / 历史导入 / 手动记录），不会用本机 token 用量推算，因为同一账户可能多台机器共用；表格里的「余额消耗」是账户级的（共用账号里其他人花的也算），旁边那列「本机估算」才是本机 Codex 按官方费率算的钱",
+        "Codex 页面不能直接联网，所以面板页内那条直连查询通道暂停中（Codex++ 的网络桥只放行 POST，而 DeepSeek 余额接口只认 GET，代码保留、桥放开 GET 就会恢复）。余额全部由可选的本机助手提供：面板「设置 → 本机助手」点「一键安装（交给 Codex）」装一次，Codex 运行时每 5 分钟自动更新一次、点「刷新余额」立刻补一次；Key 由助手在本机自己找（本机代理 / 环境变量 / config.toml 的 env_key / ~/.codex/auth.json / 本机加密保存），面板不接触 Key，也不提供手动填余额",
+        "响应正文按 provider/model 归属读取：主机名含 deepseek 的地址，或路径为 /chat/completions、/completions、/beta/chat/completions 且本次请求体里出现 deepseek 模型的地址才读；它一律不读：回环地址上的其它接口、/responses、页面自身接口、以及请求里没点名 deepseek 的流量",
+        "WebSocket 只解析「消息里出现过 deepseek 模型名」的连接（首帧认出归属后，该连接的后续帧继续解析，避免漏掉流式末尾的 usage），其余连接一帧都不读",
+        "每日余额消耗 = 当天自己的快照逐笔累加，跨零点那一小段按小时比例分给相邻两天；相邻快照隔得久（> 3 小时，例如助手没在跑）时这一段只是按时间比例估算、表里标 ≈，助手读到余额日志后会用真实快照替换",
+        "本机助手会把每次读到的余额写进助手目录的 balance.log，并回读它 + 桌面 balance\\balance.log 回填面板；如果助手是被 Codex 沙箱拉起来的（沙箱里写不了文件），面板状态行会明确提示，在普通终端重跑一次安装命令即可恢复"
+      ]
+    },
+    {
+      "id": "codex-usage-reset",
+      "name": "Codex Usage & Resets",
+      "description": "顶栏显示 5 小时剩余用量及重置时间，点击展开 5 小时、1 周用量和可用重置卡片，支持确认后使用重置。",
+      "version": "1.1.4",
+      "author": "small32",
+      "tags": [
+        "codex",
+        "usage",
+        "reset",
+        "ui"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket/pull/96",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-usage-reset.js",
+      "sha256": "35f1a0b4f941c64a1462177f2bea4a6086dc370f51adc75d5f78fbbc5f917045",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "已登录支持用量查询的官方账号"
+      ],
+      "limitations": [
+        "依赖 Codex 内部用量接口和请求通道，应用更新可能影响兼容性",
+        "使用重置会消耗账号可用重置次数，需要二次点击确认",
+        "时间使用本机时区，查询每分钟刷新"
+      ]
+    },
+    {
+      "id": "tokenlens-for-codex",
+      "name": "TokenLens for Codex",
+      "description": "在 Codex++ 底栏显示实时 tok/s、平均速度、上下文、Token、缓存、调用图表与 TOP 排行，并提供工具分类和多时间范围用量统计。",
+      "version": "1.0.5",
+      "author": "LingYingNX",
+      "tags": [
+        "codex",
+        "tokens",
+        "throughput",
+        "usage",
+        "cache",
+        "tools",
+        "ui"
+      ],
+      "homepage": "https://github.com/LingYingNX/TokenLens-for-Codex",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/tokenlens-for-codex.js",
+      "sha256": "1f2d1aa72a09116b659776a389a33691151295a4ceb4ac20652e4ca6d9a2e090",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "Codex Desktop 提供本地事件与会话记录",
+        "Magpie（可选；未安装时回退 TokenLens 本地账本/日报）"
+      ],
+      "limitations": [
+        "tok/s 来自本机 Codex 事件和已结算 Token 数据，不是供应商 API 性能指标",
+        "依赖 Codex 本地事件与会话目录结构，应用更新后可能需要适配",
+        "历史消耗覆盖 Codex 当前可访问的会话范围，覆盖不足时界面显示可用天数",
+        "Magpie 连续连接失败时指数退避，最长 30 秒重试一次"
+      ]
+    },
+    {
+      "id": "codex-native-navigation",
+      "name": "Codex 原生导航与中文补全",
+      "description": "开启 Codex 内置侧边栏导航功能，以及启用和补全中文界面。中文补全跟随 Codex 当前语言，仅在简体中文界面生效；切换 English 时恢复英文。",
+      "version": "3.2.0",
+      "author": "Codex++ Community",
+      "tags": [
+        "codex",
+        "navigation",
+        "sidebar",
+        "i18n",
+        "zh-CN"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-native-navigation.js",
+      "sha256": "f422524e40c0a50c0f03c916eb9312080169cd391962c21b7ce67bc68008f773",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "支持原生侧边栏导航及国际化的 Codex 桌面版"
+      ],
+      "limitations": [
+        "依赖 Codex 内部功能开关与设置页面结构，应用更新可能影响兼容性",
+        "优先使用官方翻译，仅补全已核对的设置页漏译，不翻译聊天内容、代码或输入框",
+        "补全仅针对简体中文；自动检测解析为简体中文时也会生效，其他语言保留应用原文",
+        "请勿同时启用旧版同名脚本，以免旧版无条件中文替换干扰语言切换"
+      ]
+    },
+    {
+      "id": "codex-rtl-text",
+      "name": "Codex RTL Text",
+      "description": "阿拉伯语、希伯来语、波斯语等从右往左书写的文字，在对话和输入框里按段落自动从右往左显示并靠右对齐；中英文段落与代码保持不变。",
+      "version": "0.1.0",
+      "author": "BigPizzaV3",
+      "tags": [
+        "codex",
+        "rtl",
+        "i18n",
+        "ui"
+      ],
+      "homepage": "https://github.com/BigPizzaV3/CodexPlusPlusScriptMarket",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/codex-rtl-text.js",
+      "sha256": "5fde293ba18499ab48325e68f91d33dd0a4679d2cced3b3effd53babe4bff537",
+      "requirements": [
+        "Codex++ 用户脚本环境"
+      ],
+      "limitations": [
+        "只调整对话内容、用户气泡与输入框，不把整个界面翻转成从右往左",
+        "每段的方向由该段第一个有方向的字符决定，以英文开头的阿拉伯语段落会按从左往右显示",
+        "依赖 Codex 对话与输入框的页面结构，应用更新可能影响兼容性"
+      ]
+    },
+    {
+      "id": "prompt-enhancement",
+      "name": "增强提示词",
+      "description": "在发送前增强 Codex 输入框中的提示词，支持 OpenAI 兼容和 Anthropic API，并提供还原及保守回填。",
+      "version": "1.0.1",
+      "author": "Meowv",
+      "tags": [
+        "prompt",
+        "productivity",
+        "llm",
+        "openai",
+        "anthropic"
+      ],
+      "homepage": "https://github.com/Meowv/prompt",
+      "script_url": "https://raw.githubusercontent.com/BigPizzaV3/CodexPlusPlusScriptMarket/05ed683c52b01679c29287d9a2645f0230f8f662/scripts/prompt-enhancement.js",
+      "sha256": "77fb2fb5e147a8822df7ddbcee9e947b7647cc2ce4a382c456cb079cd15edf89",
+      "requirements": [
+        "Codex++ 用户脚本环境",
+        "支持 OpenAI 兼容或 Anthropic 协议的模型 API、API Key 和模型 ID"
+      ],
+      "limitations": [
+        "提示词会发送到用户配置的模型 API 服务",
+        "API Key 和配置保存在渲染环境的 localStorage",
+        "依赖宿主请求桥接和 Codex 输入区结构"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "kind": "package",
+      "id": "ice-tea-voice-button",
+      "name": "冰红茶语音按钮",
+      "description": "将语音输入按钮的麦克风图标替换为冰红茶瓶身，保留原有语音输入功能。",
+      "version": "0.1.0",
+      "author": "BigPizzaV3",
+      "homepage": "https://github.com/BigPizzaV3/codexpp-ice-tea-voice-button",
+      "updated_at": "2026-10-30T20:49:36Z",
+      "repo": "BigPizzaV3/codexpp-ice-tea-voice-button",
+      "tag": "v0.1.0",
+      "sha": "982464b5a0eacebd223cd6975ba37e68840138a8",
+      "official": false,
+      "reviewedBy": "BigPizzaV3/CodexPlusPlusScriptMarket"
+    },
+    {
+      "kind": "package",
+      "id": "request-toasts",
+      "name": "请求滚动提示",
+      "description": "每完成一次模型请求，就在 Codex 右下角弹出一条提示（模型、耗时、供应商、token、成败），新的从下面顶上来，旧的逐渐变淡消失。",
+      "version": "0.1.0",
+      "author": "BigPizzaV3",
+      "homepage": "https://github.com/BigPizzaV3/codexpp-request-toasts",
+      "updated_at": "2026-11-01T15:56:32Z",
+      "repo": "BigPizzaV3/codexpp-request-toasts",
+      "tag": "v0.1.0",
+      "sha": "edd6a8093271a0bbc9275dacb3c386e95ed74119",
+      "official": true,
+      "reviewedBy": "BigPizzaV3/CodexPlusPlusScriptMarket"
+    },
+    {
+      "kind": "package",
+      "id": "rice-maid-pet",
+      "name": "大肥鱼吃米饭桌宠",
+      "description": "参考角色的可拖动悬浮桌宠。每次模型请求夹起一口白米饭，支持位置记忆、显示开关和手动喂饭；不读取聊天内容。",
+      "version": "1.0.2",
+      "author": "BigPizzaV3",
+      "homepage": "https://github.com/BigPizzaV3/codexpp-rice-maid-pet",
+      "updated_at": "2026-11-02T11:20:36Z",
+      "repo": "BigPizzaV3/codexpp-rice-maid-pet",
+      "tag": "v1.0.2",
+      "sha": "daefa4858f9e0c654208f3ba1a23d19e3375538c",
+      "official": true,
+      "reviewedBy": "BigPizzaV3/CodexPlusPlusScriptMarket"
+    }
+  ],
+  "importedFrom": {
+    "commit": "05ed683c52b01679c29287d9a2645f0230f8f662",
+    "repository": "BigPizzaV3/CodexPlusPlusScriptMarket",
+    "path": "index.json"
+  },
+  "community": {
+    "codex": [
+      "130040167/codexpp-hide-sidebar-recommendations",
+      "130040167/codexpp-session-context-window",
+      "130040167/codexpp-usage-ledger",
+      "azrael-hao/codexpp-deepseek-message-color",
+      "Bblueye/codexpp-qwen-usage-dashboard",
+      "bighamx/codexpp-session-context-bars",
+      "BigPizzaV3/codexpp-rainbow-context-bar",
+      "BigPizzaV3/codexpp-rainbow-sidebar-active",
+      "caprimoon/codexpp-token-pulse",
+      "doushaohu/codexpp-oil-title-model-settings",
+      "EntID-Ke/codexpp-native-imagegen-compat",
+      "fgyuuang/codexpp-composer-screen-capture",
+      "jkmmd/1",
+      "luojinghao/codex-live-wallpaper",
+      "MRLEILOVE/codex-quick-picker",
+      "qdkkdq/codexpp-codex-learn-prompt-deck",
+      "sekiwhat/codexpp-glm-coding-quota",
+      "sueenthear/codexpp-relay-station-status",
+      "sueenthear/codexpp-usage-statusline",
+      "xenstar/codexpp-accio-bridge",
+      "xyxkgjx/codexpp-pet-smooth-scaling",
+      "YOUIMARK/codexpp-hide-codexpp-sidebar",
+      "YOUIMARK/codexpp-usage-statusline"
+    ],
+    "claude": [],
+    "antigravity": []
+  }
+}
