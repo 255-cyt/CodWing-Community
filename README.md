@@ -4,6 +4,14 @@
 
 [投稿皮肤](https://github.com/255-cyt/CodWing-Community/issues/new?template=theme.yml) · [投稿扩展](https://github.com/255-cyt/CodWing-Community/issues/new?template=extension.yml) · [查看审核进度](https://github.com/255-cyt/CodWing-Community/issues)
 
+## 作品归属与使用许可
+
+作品及素材的权利归原作者和其他权利人所有。CodWing 维护收录目录和投稿审核。第三方作品按原始许可使用，收录不授予额外转载或商用权利。请保留作者、原作链接和许可声明。
+
+[查看逐项来源、许可与下架方式](ATTRIBUTION.md) · [主题收录目录](market/collection.json) · [审核通过的投稿](market/themes.json)
+
+客户端统一在「CodWing 社区」展示随附配色、适配主题、外部作品引用和通过审核的投稿。外部作品仍从原站读取，第三方主题包和图片不在这里重新发布。
+
 ## 分享皮肤
 
 1. 在皮肤编辑器中导出主题配置。在自己的公开 GitHub 仓库根目录上传下表对应的 JSON 文件，每个客户端各一份，文件最大 3 MiB。
