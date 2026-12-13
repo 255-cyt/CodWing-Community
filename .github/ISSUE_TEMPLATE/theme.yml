@@ -1,19 +1,20 @@
 name: 皮肤投稿
-description: 上传 CodWing 为已保存主题生成的一个 JSON 文件
+description: 在 CodWing 中选好作品，用自动填写的文件链接或上传一个主题文件
 title: "[皮肤] "
 labels: ["theme"]
 body:
   - type: markdown
     attributes:
       value: |
-        在「皮肤管理 → 我的主题」点击作品旁的「投稿」，检查图片、文字和授权后生成投稿文件。无需新建仓库。
-        **这里公开可见。** 请只上传自己的作品或已获授权的内容。提交即表示同意 CodWing 按所选许可展示和分发，作品权利归原权利人。请勿上传私人照片、令牌或本机路径。
+        **下方已有文件链接？** 检查后直接提交，无需重复上传。
+        **投稿框是空的？** 在 CodWing「皮肤管理 → 我的主题」点击作品旁的「投稿」。Windows 用户点击「复制文件并前往投稿」后，在下方按 Ctrl+V。也可以从弹出的文件夹拖入唯一的 `codwing-…json` 文件。等上传完成再提交。
+        投稿公开可见。请检查文字、照片和素材授权，勿粘贴本机路径、令牌或 AI 指令。作品归原权利人，提交表示同意 CodWing 按所选许可展示和分发。[使用许可与投稿说明](https://github.com/255-cyt/CodWing-Community#分享皮肤)
   - type: textarea
     id: attachment
     attributes:
-      label: 拖入投稿文件
-      description: 把 codwing- 开头的 JSON 拖到下方，等上传完成再点提交。可补充预览或来源。使用旧版时也可提供公开作品链接与许可。
-      placeholder: 从打开的文件夹拖入一个 JSON 文件
+      label: 主题文件或文件链接
+      description: 只需一个由 CodWing 生成的 JSON 文件或对应链接。旧版也可填写公开作品地址和许可。
+      placeholder: 在这里粘贴或拖入 codwing- 开头的 JSON 文件
     validations:
       required: true
   - type: markdown
